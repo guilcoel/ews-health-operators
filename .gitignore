@@ -1,0 +1,19 @@
+# R
+.Rhistory
+.Rdata
+.RData
+.Rproj.user
+*.Rproj
+
+# Data (raw files too large for GitHub)
+data/raw/
+*.dbc
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*~
